@@ -10,3 +10,5 @@ CleanPrefs_FILES = Tweak.x
 CleanPrefs_CFLAGS = -fobjc-arc
 
 include $(THEOS_MAKE_PATH)/tweak.mk
+SUBPROJECTS += CleanPrefsPrefs
+include $(THEOS_MAKE_PATH)/aggregate.mk
