@@ -1,0 +1,9 @@
+Package: com.ismail.cleanprefs
+Name: CleanPrefs
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Rootless tweak to hide selected Settings rows safely
+Maintainer: Ismail El Arroud
+Author: Ismail El Arroud
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000)
